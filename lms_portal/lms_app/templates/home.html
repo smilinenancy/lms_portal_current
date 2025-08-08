@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<main role="main">
+<div class = "jumbotron">
+    <div class="container">
+        <img src="{% static '/lib_logo.png' %}" class="rounded float-start" alt="LMS" height="200" style="margin-right: 20px">
+        <h1 class="display-4">Hello, Readers!!</h1>
+        <p>Welcome to City Library, We have a large collection of books to carter the reading needs of all kinds of readers.</p>
+        <p><a role="button" href="" class="btn btn-primary "  >Browse our collections >></a></p>
+    </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="col">
+      <h3>Why reading is important?</h3>
+        <p>Reading is important because it improves knowledge and vocabulary, helping us communicate better.
+            It enhances focus and concentration, boosting our thinking skills.
+        </p>
+    </div>
+    <div class="col">
+      <h3>Key Benefits</h3>
+        <ul>
+            <li>Enhances Knowledge</li>
+            <li>Improves Brain Function </li>
+            <li>Strengthens Language Skills </li>
+            <li>Reduces Stress</li>
+        </ul>
+    </div>
+    <div class="col">
+      <h3>Thought for the day!!</h3>
+        <p>"A reader lives a thousand lives before he dies. The man who never reads lives only one."
+            -George R.R. Martin
+        </p>
+    </div>
+  </div>
+    <hr>
+</div>
+ </main>
+<footer class="container">
+    <p>© City Library 2025</p>
+</footer>
+{% endblock %}
